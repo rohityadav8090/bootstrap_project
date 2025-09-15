@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+  font-weight: 500;
+}
+
+.clr{
+    color: #d96827;
+}
+
+.line-h{
+    line-height: 2;
+}
+
+.first-head{
+      font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 600;
+  font-size: 6rem;
+}
+
+.second-head{
+     font-family: "Playfair Display", serif;
+     font-weight: 500;
+      font-size: 6rem;
+}
+
+.third-head{
+      font-family: "Poppins", sans-serif;
+  font-weight: 600;
+   font-size: 6rem;
+}
+
+
+/*Third Section CSS Start Here*/
+
+.more-about-me{
+    text-decoration: none;
+    color: #1D262B;
+    font-weight: 600;
+}
+
+/*Third Section CSS End Here*/
+
+@media screen and (max-width: 600px) {
+  .font-head{
+    font-size: 2.5rem;
+  }
+}
+
